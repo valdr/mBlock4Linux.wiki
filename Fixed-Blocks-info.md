@@ -3,7 +3,6 @@ I decided that the file I created was actually better as a wiki...
 
 **mBlock4Linux, like Linux is Open Source. Which is nothing if not with collaboration.**
 
-## Fixed Blocks info
 ### BEGIN group
 * When start
 
