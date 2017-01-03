@@ -1,7 +1,6 @@
-Welcome to the mBlock4Linux wiki!
-I decided that the file I created was actually better as a wiki...
-
-**mBlock4Linux, like Linux is Open Source. Which is nothing if not with collaboration.**
+Here is a description of the blocks that can be found in the Android mBlocks app:
+There are 7 groups of blocks in total
+They are as follows:
 
 ### BEGIN group
 * When start
@@ -29,6 +28,8 @@ The blocks in this group are:
 [degrees: like speed, it pops up a numberpad of sorts, and seemingly any integer is acceptable...]
 * stop moving
 
+
+## ToDo List
 ### DISPLAY group
 * To be defined
 ### EVENT group
