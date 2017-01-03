@@ -3,7 +3,7 @@ There are 7 groups of blocks in total
 They are as follows:
 
 ### BEGIN group
-* When start
+* when start
 
 ### MOVE group
 This group has 6 controls that can be programmed:
@@ -30,13 +30,16 @@ The blocks in this group are:
 
 
 ## ToDo List
+
+* Write out the code for the controls...
+
 ### DISPLAY group
-* To be defined
+`to be defined`
 ### EVENT group
-* To be defined
+`to be defined`
 ### DETECT group
-* To be defined
+`to be defined`
 ### MATH group
-* To be defined
+`to be defined`
 ### CONTROLS group
-* To be defined
+`to be defined`
