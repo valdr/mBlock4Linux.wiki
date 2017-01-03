@@ -1,0 +1,1 @@
+[Fixed Blocks (info)](https://github.com/valdr/mBlock4Linux/wiki/Fixed-Blocks-info)
