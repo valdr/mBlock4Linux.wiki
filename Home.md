@@ -1,22 +1,20 @@
-# Welcome to the mBlock4Linux wiki!
-
+Welcome to the mBlock4Linux wiki!
 I decided that the file I created was actually better as a wiki...
 
+**mBlock4Linux, like Linux is Open Source. Which is nothing if not with collaboration.**
+
 ## Fixed Blocks info
+### BEGIN group
+* When start
 
-# mBlock4Linux, like Linux is Open Source. Which is nothing if not with collaboration.
-
-# BEGIN group
-## When start
-
-# MOVE group
-# This group has 6 controls that can be programmed:
-## JOYSTICK
-## QUAD DIRECTION PAD
-## BUTTON
-## ON/OFF Switch
-## SLIDER for DC Motor 1
-## SLIDER for DC Motor 2
+### MOVE group
+This group has 6 controls that can be programmed:
+* JOYSTICK
+* QUAD DIRECTION PAD
+* BUTTON
+* ON/OFF Switch
+* SLIDER for DC Motor 1
+* SLIDER for DC Motor 2
 
 
 ## run <direction> at speed <int>
